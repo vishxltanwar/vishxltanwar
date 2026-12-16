@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="A terminal running SELECT * FROM vishal">
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:19px;fill:#e6edf3;white-space:pre}
+  .k{fill:#ffb454;font-weight:700}.d{fill:#7d8590}.g{fill:#3fdc97}
+  .cover{fill:#0d1117;transform:translateX(800px);animation:type 1s steps(32) both}
+  .cur{fill:#3fdc97;animation:blink 1s steps(1) infinite}
+  @keyframes type{from{transform:translateX(0)}to{transform:translateX(800px)}}
+  @keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.cover,.cur{animation:none}}
+</style>
+<clipPath id="w"><rect width="840" height="300" rx="14"/></clipPath>
+<g clip-path="url(#w)">
+<rect width="840" height="300" fill="#0d1117"/>
+<rect width="840" height="40" fill="#161b22"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="46" cy="20" r="6" fill="#ffbd2e"/><circle cx="68" cy="20" r="6" fill="#27c93f"/>
+<text x="420" y="26" text-anchor="middle" class="d" style="font-size:14px">vishal@desk</text>
+<text x="32" y="82"><tspan class="g">&gt; </tspan><tspan class="k">SELECT</tspan> * <tspan class="k">FROM</tspan> vishal;</text>
+<rect class="cover" x="50" y="62" width="800" height="28" style="animation-delay:.4s"/>
+<text x="32" y="126"><tspan class="d">name    </tspan>Vishal Tanwar</text>
+<rect class="cover" x="28" y="106" width="820" height="28" style="animation-delay:1.6s;animation-duration:.6s"/>
+<text x="32" y="158"><tspan class="d">role    </tspan><tspan class="g">software developer</tspan></text>
+<rect class="cover" x="28" y="138" width="820" height="28" style="animation-delay:2.2s;animation-duration:.6s"/>
+<text x="32" y="190"><tspan class="d">builds  </tspan>Django backends, Flutter apps</text>
+<rect class="cover" x="28" y="170" width="820" height="28" style="animation-delay:2.8s;animation-duration:.6s"/>
+<text x="32" y="222"><tspan class="d">before  </tspan>data analysis</text>
+<rect class="cover" x="28" y="202" width="820" height="28" style="animation-delay:3.4s;animation-duration:.6s"/>
+<text x="32" y="254"><tspan class="d">asks    </tspan>"so what's actually going on here?"</text>
+<rect class="cover" x="28" y="234" width="820" height="28" style="animation-delay:4s"/>
+<rect class="cur" x="32" y="268" width="11" height="18"/>
+</g>
+</svg>
