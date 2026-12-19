@@ -152,7 +152,7 @@ def dawn():
     return svg(840, 260, 'Dawn over the city: build passed, gym next', body, style)
 
 
-files = {'hero.svg': hero(), 'stack.svg': stack(), 'dawn.svg': dawn()}
+files = {'desk.svg': hero(), 'stack.svg': stack(), 'dawn.svg': dawn()}
 for slug, t, s in (('about', "Who's at the keyboard", 'WHOAMI'),
                    ('stack', 'Stack', 'WITHIN REACH'), ('log', 'Commit log', 'EVERY COMMIT, EATEN NIGHTLY'),
                    ('ping', 'Ping me', 'I REPLY. EVENTUALLY.')):

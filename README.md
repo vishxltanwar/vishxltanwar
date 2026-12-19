@@ -1,4 +1,4 @@
-<p align="center"><img src="./profile/hero.svg" width="100%" alt="Vishal Tanwar, software developer. Doesn't talk much. Ships anyway."></p>
+<p align="center"><img src="./profile/desk.svg" width="100%" alt="Vishal Tanwar, software developer. Doesn't talk much. Ships anyway."></p>
 
 <p align="center"><img src="./profile/h-about.svg" width="100%" alt="Who's at the keyboard"></p>
 
