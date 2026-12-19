@@ -59,6 +59,7 @@ def hero():
 <radialGradient id="tglow"><stop offset="0" stop-color="{TEAL}" stop-opacity=".9"/><stop offset="1" stop-color="{TEAL}" stop-opacity="0"/></radialGradient>
 <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{AMBER}" stop-opacity=".4"/><stop offset="1" stop-color="{AMBER}" stop-opacity="0"/></linearGradient>
 <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<clipPath id="scr"><rect x="548" y="176" width="194" height="104"/></clipPath>
 <clipPath id="win"><rect x="470" y="28" width="330" height="220" rx="4"/></clipPath>
 {GRAIN}<clipPath id="card"><rect width="840" height="380" rx="16"/></clipPath></defs>
 <g clip-path="url(#card)">
@@ -73,7 +74,7 @@ def hero():
 <path d="M458 222l-46 78h90z" fill="url(#cone)"/>
 <rect x="494" y="282" width="18" height="18" rx="3" fill="#151c2a"/>{steam}
 <rect x="540" y="168" width="210" height="120" rx="8" fill="#0b0f17" stroke="#2a3140" stroke-width="3"/>
-<rect x="548" y="176" width="194" height="104" fill="#0d1117"/>{''.join(code)}
+<rect x="548" y="176" width="194" height="104" fill="#0d1117"/><g clip-path="url(#scr)">{''.join(code)}</g>
 <rect class="cur" x="556" y="270" width="6" height="7" fill="{TEAL}"/>
 <rect x="638" y="288" width="14" height="12" fill="#151c2a"/>
 <rect x="360" y="300" width="480" height="10" fill="#151c2a"/><rect x="360" y="310" width="480" height="70" fill="#05070c"/>
