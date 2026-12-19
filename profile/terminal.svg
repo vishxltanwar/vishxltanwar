@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="A terminal running SELECT * FROM vishal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="SELECT * FROM vishal: software developer, afk: gaming, sports and gym, talks rarely, cares about the code">
 <style>
   text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:19px;fill:#e6edf3;white-space:pre}
   .k{fill:#ffb454;font-weight:700}.d{fill:#7d8590}.g{fill:#3fdc97}
@@ -20,11 +20,11 @@
 <rect class="cover" x="28" y="106" width="820" height="28" style="animation-delay:1.6s;animation-duration:.6s"/>
 <text x="32" y="158"><tspan class="d">role    </tspan><tspan class="g">software developer</tspan></text>
 <rect class="cover" x="28" y="138" width="820" height="28" style="animation-delay:2.2s;animation-duration:.6s"/>
-<text x="32" y="190"><tspan class="d">builds  </tspan>Django backends, Flutter apps</text>
+<text x="32" y="190"><tspan class="d">afk     </tspan>gaming · sports · gym</text>
 <rect class="cover" x="28" y="170" width="820" height="28" style="animation-delay:2.8s;animation-duration:.6s"/>
-<text x="32" y="222"><tspan class="d">before  </tspan>data analysis</text>
+<text x="32" y="222"><tspan class="d">talks   </tspan>rarely</text>
 <rect class="cover" x="28" y="202" width="820" height="28" style="animation-delay:3.4s;animation-duration:.6s"/>
-<text x="32" y="254"><tspan class="d">asks    </tspan>"so what's actually going on here?"</text>
+<text x="32" y="254"><tspan class="d">cares   </tspan>about the code. not much else.</text>
 <rect class="cover" x="28" y="234" width="820" height="28" style="animation-delay:4s"/>
 <rect class="cur" x="32" y="268" width="11" height="18"/>
 </g>

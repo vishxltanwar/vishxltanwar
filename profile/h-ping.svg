@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 78" width="840" height="78" role="img" aria-label="Ping me"><style>.rule{transform-box:fill-box;transform-origin:right;animation:rule 1.2s cubic-bezier(.6,0,.2,1) both}.r{transform-origin:left}@keyframes rule{from{transform:scaleX(0)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs><rect width="840" height="78" rx="12" fill="#0b111d"/>
+<rect width="840" height="78" rx="12" filter="url(#grain)" opacity=".06"/>
+<path class="rule" d="M120 36H333" stroke="#3fdc97" stroke-opacity=".45"/><path class="rule r" d="M507 36H720" stroke="#3fdc97" stroke-opacity=".45"/>
+<path d="M333 36l4-4 4 4-4 4zM499 36l4-4 4 4-4 4z" fill="#3fdc97"/>
+<text x="420" y="44" text-anchor="middle" font-family='Georgia,"Times New Roman",serif' font-size="28" fill="#f0e6d2">Ping me</text>
+<text x="420" y="64" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11" letter-spacing="3" fill="#6e7681">I REPLY. EVENTUALLY.</text></svg>
